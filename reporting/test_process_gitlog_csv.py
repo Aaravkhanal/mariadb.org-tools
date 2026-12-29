@@ -22,7 +22,7 @@ class ProcessGitLogCsvTest(unittest.TestCase):
             header,
             ["2026-12-01", 'Doe, "Jane"', "Research, Inc.",
              "jane@example.com", "2", "3", "4"],
-            ["2026-12-02", "Alex", "alex@example.com", "1", "3", "0"],
+            ["2026-12-02", "Alex, Smith", "alex@example.com", "1", "3", "0"],
             ["2026-12-03", "Sam", "Unknown", "sam@example.com", "2", "1", "0"],
             ["2026-12-04", "Lee", "", "lee@example.com", "1", "1", "0"],
         ]
